@@ -3,7 +3,7 @@
 **Author:** Avery Kanel
 
 ## Motivation
-Moroccan Arabic (Darija) is a low-resource, North African, Arabic dialect that faces a number of novel issues in the NLP world. Among them is the fact that Darija uses two alphabets (both Latin and Arabic), sometimes intra-sententially, to express the same words, and that both alphabets suffer from non-standardized spelling. For example, the French loanword, *sac* can be written as `sac`, `sak`, `sack` or...
+Moroccan Arabic (Darija) is a low-resource, North African, Arabic dialect that faces a number of novel issues in the NLP world. Among them is the fact that Darija uses two alphabets (both Latin and Arabic), sometimes intra-sententially, to express the same words, and that both alphabets suffer from non-standardized spelling. For example, the French loanword, *sac* can be written as `sac`, `sak`, `sack`, 'ساك', or 'صاك'
 
 While both the Latin and Arabic scripts have some level of non-standardized spelling, the Latin script tends to have more. For example, the Darija word "I want" can be written many different ways in Latin: `bghit`, `bght`, `bgheet`, `bgt`, but is almost always written as `بغيت` in Arabic. That is one of the reasons why many Maghreebi NLP algorithms tend to perform better on Arabic scripts than their Latin counterparts. Additionally, some Darija NLP models are only trained to recognize Arabic text.
 
